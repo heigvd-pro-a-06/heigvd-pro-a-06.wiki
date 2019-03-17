@@ -35,7 +35,7 @@ doit posséder au minimum les éléments suivant : une rubrique introduction dan
 
 ​		un exemple :
 
-<center><div>![Alexandre.Gabrielli](image\Diagrame_UML.PNG)</div></center>
+<center><div>![Alexandre.Gabrielli](.\image\Diagrame_UML.PNG)</div></center>
 
 ## comment travailler dessus
 
