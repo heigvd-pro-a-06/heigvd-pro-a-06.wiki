@@ -11,13 +11,13 @@
 ## CSS
 * todo
 
-# wiki gitHub
+# wiki gitHub 
 
 ## Que mettre sur le wiki
 
 Tout les documents qui s'adresse au développeur doivent être accessible sur le GitHub du projet.
 
-## Language
+## Langage
 
  Ce document doit être rédiger en markdown
 
