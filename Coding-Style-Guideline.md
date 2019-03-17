@@ -31,11 +31,11 @@ doit posséder au minimum les éléments suivant : une rubrique introduction dan
 
 * mettre les images en racine du wiki (pas d'autre solution):
 
-<center><div>![User](monImage.PNG)</div></center>
+<center><div>![titre](monImage.PNG)</div></center>
 
 ​		un exemple :
 
-<center><div>![Alexandre.Gabrielli](Diagrame_UML.PNG)</div></center>
+<center><div>![diagram UML](Diagrame_UML.PNG)</div></center>
 
 ## comment travailler dessus
 
