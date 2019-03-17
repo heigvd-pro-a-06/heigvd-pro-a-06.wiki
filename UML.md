@@ -8,7 +8,7 @@ Ce document s'adresse au collaborateur du projet, il permet d'expliquer brièvem
 
 # Diagramme 
 
-![](.\image\Diagrame_UML.PNG)
+![](Diagrame_UML.PNG)
 
 ## Vote
 
