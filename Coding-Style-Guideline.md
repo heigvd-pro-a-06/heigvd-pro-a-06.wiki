@@ -37,3 +37,6 @@ doit posséder au minimum les éléments suivant : une rubrique introduction dan
 
 <center><div>![Alexandre.Gabrielli](image\Diagrame_UML.PNG)</div></center>
 
+## comment travailler dessus
+
+Merci de créer une branch (par exemple DiagrameUML) de travailler sur cette branch en y sauvegardant régulièrement votre travail. Lors que vous êtes satisfait de votre travail vous pouvez directement merge sur la branch master.
