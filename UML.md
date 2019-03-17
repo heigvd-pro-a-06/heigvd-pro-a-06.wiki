@@ -10,3 +10,9 @@ Ce document s'adresse au collaborateur du projet, il permet d'expliquer brièvem
 
 ![Alexandre.Gabrielli](image\Diagrame_UML.PNG)
 
+## Vote
+
+Nous avons choisi que lorsqu'un utilisateur vote une relation est créer entre lui(User) et le message pour lequel il a voté. Un boolean "up" sera stoquer, s'il est true alors cela voudrait dire que le vote est positif sinon la valeur sera a false. 
+
+Cella nous permet de savoir si un utilisateur a déjà voter pour un message et ce qu'il a voter afin qu'il ne puisse pas voter plusieurs fois et qu'il puisse changer son vote. 
+
