@@ -6,7 +6,7 @@
 
 Ce document s'adresse au collaborateur du projet, il permet d'expliquer brièvement les choix d'implémentation du projet. Ce document peut subir des changements au fur et à mesure de l'avancement du projet.
 
-# Diagramme 
+## Diagramme 
 
 ![Alexandre.Gabrielli](Diagrame_UML.PNG)
 
