@@ -8,7 +8,7 @@ Ce document s'adresse au collaborateur du projet, il permet d'expliquer brièvem
 
 # Diagramme 
 
-![](Diagrame_UML.PNG)
+![Alexandre.Gabrielli](Diagrame_UML.PNG)
 
 ## Vote
 
