@@ -16,3 +16,7 @@ Nous avons choisi que lorsqu'un utilisateur vote une relation est créer entre l
 
 Cella nous permet de savoir si un utilisateur a déjà voter pour un message et ce qu'il a voter afin qu'il ne puisse pas voter plusieurs fois et qu'il puisse changer son vote. 
 
+## Discution
+
+Nous avons choisi qu'une discussion possèdera un seul et uniquement message (que nous appellerons message "root"), tout les messages du fils de discussion seront soit des réponses à ce message "root" soit des réponses a des réponses (il n'y a pour l'instant pas de limite à la cascade de réponse).
+
