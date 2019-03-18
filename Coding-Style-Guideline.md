@@ -25,9 +25,7 @@ Tout les documents qui s'adresse au développeur doivent être accessible sur le
 
 * le format de l'image doit être "PNG".
 
-* mettre les images en racine du wiki (pas d'autre solution):
-
-<center><div>![titre](monImage.PNG)</div></center>
+* mettre les images en racine du wiki (pas d'autre solution): <center><div>![titre](monImage.PNG)</div></center>
 
 ​		un exemple :
 
