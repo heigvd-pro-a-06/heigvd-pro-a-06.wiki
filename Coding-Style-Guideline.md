@@ -21,7 +21,7 @@ Tout les documents qui s'adresse au développeur doivent être accessible sur le
 
  Ce document doit être rédiger en markdown
 
-## image 
+## insertion d'une image 
 
 * le format de l'image doit être "PNG".
 
@@ -33,6 +33,3 @@ Tout les documents qui s'adresse au développeur doivent être accessible sur le
 
 <center><div>![diagram UML](Diagrame_UML.PNG)</div></center>
 
-## comment travailler dessus
-
-Merci de créer une branch (par exemple DiagrameUML) de travailler sur cette branch en y sauvegardant régulièrement votre travail. Lors que vous êtes satisfait de votre travail vous pouvez directement merge sur la branch master.
