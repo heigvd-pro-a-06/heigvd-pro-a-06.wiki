@@ -3,7 +3,7 @@
 ## SQL
 * todo
 ## Java
-* todo
+* voir page guides de Style java
 
 ***
 ## Javascript
