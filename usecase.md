@@ -1,4 +1,4 @@
-# UserCase 
+# UseCase 
 
 ## introduction
 
