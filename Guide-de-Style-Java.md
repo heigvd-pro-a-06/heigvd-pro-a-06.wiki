@@ -1,10 +1,10 @@
 *** 
-#Code de Style pour la programmation Java
+Code de Style pour la programmation Java
 ***
 
-Ce document a pour but de montrer les règles communement adoptées par la communauté de devellopeurs java destinée à simplifier la relecture du code source
+Ce document a pour but de montrer les règles communément adoptées par la communauté de develloppeurs java destinée à simplifier la relecture du code source
 
-##Les identificateurs
+Les identificateurs
 
 1.	les identificateurs Java doivent commencer par une lettre minuscule ou un caractère souligné (_).
 2.	Ils peuvent ensuite contenir n'importe quelle combinaison des caractères suivants :
