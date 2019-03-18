@@ -4,7 +4,7 @@
 
 Ce document a pour but de montrer les règles communement adoptées par la communauté de devellopeurs java destinée à simplifier la relecture du code source.
 
-Les identificateurs
+## Les identificateurs
 
 1.	les identificateurs Java doivent commencer par une lettre minuscule ou un caractère souligné (_).
 2.	Ils peuvent ensuite contenir n'importe quelle combinaison des caractères suivants :
@@ -17,16 +17,17 @@ Les identificateurs
 		
 -	caractère souligné
 
-##Les classes et interfaces
+## Les classes et interfaces
 Tout nom de classe ou d'interface doit commencer par une Majuscule suivie de minuscules. Si ce nom est constitué de plusieurs mots, on utilisera une majuscule pour chaque nouveau mot. L'usage du caractère tiret bas est proscrit car fatiguant la vision. 
 
 Exemple: `CreerUtilisateur`, `Discussion` , `PoursuiteCible`
 
-Membres
+## Membres
 
 A l'exception notable des constantes, le nom d'un attribut d'instance commence toujours par une minuscule.A l'instar des noms de classes ou d'interfaces, on utilise exclusivement des combinaisons de minuscules.
 
-###attributs d'instance
+### attributs d'instance
+
 `int identifiant;`
 
 `Discussion discutionDeBase;` 
@@ -34,6 +35,7 @@ A l'exception notable des constantes, le nom d'un attribut d'instance commence t
 `java.awt.Color couleur;`
 
 ### Methode d'instance
+
 `Discusion getDiscussion();`
 `void changerUser(Utilisateur nouvelUtilisateur);`
 
@@ -47,7 +49,7 @@ l'identificateur d'une constante est toujours totalement en MAJUSCULES. Exemple:
 
 En règle général, il est toujours recommandé de placer une accolade sur une ligne isolée. La taille la plus courante d'indentation étant de 2 colonnes.
 
-bloc if
+### bloc if
 
 	if (condition)
 	instruction simple;
@@ -84,7 +86,7 @@ bloc if
 
 
 
-###Block switch
+### Block switch
 
 	switch (discriminant)
 	{
@@ -100,7 +102,7 @@ bloc if
     		instruction;
 	}
 	
-###Boucles
+### Boucles
 
 La disposition des boucles obéit aux mêmes règles que celles des instructions conditionnelles.
 
@@ -112,7 +114,7 @@ La disposition des boucles obéit aux mêmes règles que celles des instructions
   		instructions;
 	}
 
-###Boucles do While
+### Boucles do While
 Dans ce cas, et afin d'éviter des confusions, il est préconisé de placer le while directement à la suite de l'accolade fermante si vous utilisez un bloc d'instructions.
 
 	do
@@ -120,7 +122,7 @@ Dans ce cas, et afin d'éviter des confusions, il est préconisé de placer le w
   	  instructions;
 	} while (condition);
 	
-###Boucle for
+### Boucle for
 le placement des trois sous parties de l'entête se font sur la même ligne
 
 	for (initialisation ; test ; mise a jour)
@@ -128,15 +130,15 @@ le placement des trois sous parties de l'entête se font sur la même ligne
   		instructions;
   	}
   	
-##Présentation des classes
-###Géneral
+## Présentation des classes
+### Géneral
 De manière générale, on commence par les déclarations publiques avant les parties plus privées de la classe de manière à donner la priorité de lecture aux informations qui sont disponibles aux clients de la classe.
 
 De même, il faut éviter de définir plusieurs classes dans le même fichier source. La notion de package est faite pour cela.
 
 Au début de chaque classe, veillez à insérer un cartouche expliquant le but de la classe, ainsi que ses éventuelles classes imbriquées. L'utilisation de commentaires commençant par /** permet de générer automatiquement la documentation à l'aide de l'utilitaire javadoc.
 
-###Declaration des attributs ou des variables locales
+### Declaration des attributs ou des variables locales
 On ne met qu'un seul attribut (respectivement, une seule variable) par ligne de déclaration. Cela simplifie considérablement la lecture, surtout s'il y a des initialisations ! En outre, on veillera à aligner les noms des identificateurs. 
 
 ###Definition des méthodes
