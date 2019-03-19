@@ -1,7 +1,7 @@
 # Versions utilisées pour le projet
 
 ## DB
-todo
+* Postgresql 9.6.12
 ## Backend
 * Java JDK 11
 * Springboot 2.1.3
