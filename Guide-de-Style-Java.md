@@ -1,5 +1,5 @@
 *** 
-#Code de Style pour la programmation Java
+# Code de Style pour la programmation Java
 ***
 
 Ce document a pour but de montrer les règles communement adoptées par la communauté de devellopeurs java destinée à simplifier la relecture du code source.
