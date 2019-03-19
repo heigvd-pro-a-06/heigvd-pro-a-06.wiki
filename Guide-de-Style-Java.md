@@ -141,7 +141,7 @@ Au début de chaque classe, veillez à insérer un cartouche expliquant le but d
 ### Declaration des attributs ou des variables locales
 On ne met qu'un seul attribut (respectivement, une seule variable) par ligne de déclaration. Cela simplifie considérablement la lecture, surtout s'il y a des initialisations ! En outre, on veillera à aligner les noms des identificateurs. 
 
-###Definition des méthodes
+### Definition des méthodes
 Une méthode se présente à la manière d'un bloc de code précédé d'un entête, lequel est composé des éléments suivants :
 
 -	Type de retour
