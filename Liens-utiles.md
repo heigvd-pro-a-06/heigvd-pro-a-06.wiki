@@ -1,5 +1,5 @@
 todo, rapatrier ici 
 
-# DB
+# DB
 
 [postgresql commandes](https://www.postgresql.org/docs/9/app-psql.html)
