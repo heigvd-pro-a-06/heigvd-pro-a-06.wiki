@@ -55,32 +55,26 @@ En règle général, il est toujours recommandé de placer une accolade sur une 
 	instruction simple;
 	
 	***********************
-	if (condition)
-	{
+	if (condition){
  		bloc d'instructions;
 	}
 	
 	************************
-	if (condition1)
-	{
+	if (condition1){
  	 	bloc d'instructions;
 	}
-	else
-	{
+	else{
  		bloc d'instructions;
 	}
 	
 	************************
-	if (condition1)
-	{
+	if (condition1){
   		bloc d'instructions;
 	}
-	else if (condition2)
-	{
+	else if (condition2){
  		bloc d'instructions;
 	}
-	else
-	{
+	else{
  		bloc d'instructions;
 	}
 
@@ -88,8 +82,7 @@ En règle général, il est toujours recommandé de placer une accolade sur une 
 
 ### Block switch
 
-	switch (discriminant)
-	{
+	switch (discriminant){
   		case cas1:
     		instruction1;
    			instruction2;
@@ -109,24 +102,21 @@ La disposition des boucles obéit aux mêmes règles que celles des instructions
 	while (condition)
   		instruction simple;
   	**************************
-	while (condition)
-	{
+	while (condition){
   		instructions;
 	}
 
 ### Boucles do While
 Dans ce cas, et afin d'éviter des confusions, il est préconisé de placer le while directement à la suite de l'accolade fermante si vous utilisez un bloc d'instructions.
 
-	do
-	{
+	do{
   	  instructions;
 	} while (condition);
 	
 ### Boucle for
 le placement des trois sous parties de l'entête se font sur la même ligne
 
-	for (initialisation ; test ; mise a jour)
-  	{
+	for (initialisation ; test ; mise a jour){
   		instructions;
   	}
   	
@@ -154,8 +144,7 @@ Il y a plusieurs méthodes de présentation de cet entête.il est préfèrable d
 	type_de_retour 	identificateur(type_premier_parametre   identificateur1,
                               
                         		   type_second_parametre    identificateur2,
-                                  ...)
-	{
+                                  ...) {
   		Declarations locales 
   		Code
 	}
