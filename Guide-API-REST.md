@@ -1,9 +1,13 @@
 # Guide pour faire une bonne API REST
 ## Des noms, pas des verbes
-`discussions`
+`/discussions`
 pas 
-`getAlldiscussions`
+`/getAlldiscussions`
 
+## Utiliser des pluriels
+`/discussions`
+pas 
+`/discussion`
 ## Méthode adéquate
 
 * GET
