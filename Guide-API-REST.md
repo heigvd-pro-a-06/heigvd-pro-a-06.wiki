@@ -17,7 +17,7 @@ utiliser la méthode adéquate pour l'action à acomplir
 
 Lorsqu'il y a plusieurs informations à passer, utiliser des paramètres
 
-## Utiliser les codes HTTP
+## Utiliser les codes HTTP
 
 * 200 OK
 * 201 CRÉÉ
@@ -29,7 +29,7 @@ Lorsqu'il y a plusieurs informations à passer, utiliser des paramètres
 * 500
 * 502
 
-# Pagination
+# Pagination
 
 Limiter la taille des requêtes par défaut
 
