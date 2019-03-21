@@ -22,12 +22,12 @@ Lorsqu'il y a plusieurs informations à passer, utiliser des paramètres
 * 200 OK
 * 201 CRÉÉ
 * 202 ACCEPTÉ
-* 400
-* 401
-* 403
-* 404
-* 500
-* 502
+* 400 MAUVAISE REQUÊTE
+* 401 NON AUTHORISÉ
+* 403 INTERDIT
+* 404 NON TROUVÉ
+* 500 ERREUR INTERNE SERVEUR
+* 502 MAUVAISE PASSERELLE
 
 ## Pagination
 
