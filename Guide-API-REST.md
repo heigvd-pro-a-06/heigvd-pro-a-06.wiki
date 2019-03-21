@@ -29,7 +29,7 @@ Lorsqu'il y a plusieurs informations à passer, utiliser des paramètres
 * 500
 * 502
 
-# Pagination
+## Pagination
 
 Limiter la taille des requêtes par défaut
 
