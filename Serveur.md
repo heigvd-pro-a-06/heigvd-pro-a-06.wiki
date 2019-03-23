@@ -3,4 +3,7 @@
 ## connexion via ssh
 
 ### Windows
-![](sshconnection.PNG)
+
+```sh
+ssh heiguser@IP.IP.IP.IP
+```
