@@ -9,8 +9,12 @@ ssh heiguser@IP.IP.IP.IP
 ```
 
 ## commande 
+### pour avoir le rôle postegres 
+```sh
+sudo -u postgres -i 
+```
+### pour voir la liste des users
 
 ```sh
-/etc/init.d/postgresql start
+sudo postgres -c '\du' 
 ```
-semble fonctionner
