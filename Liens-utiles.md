@@ -1,0 +1,15 @@
+todo, rapatrier ici 
+
+# Frontend
+## Vue.js
+[vues.js doc officielle exemples](https://vuejs.org/v2/examples/)
+
+[Vue.js Devtools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=fr)
+*À installer pour bosser sur le frontend*
+# Backend
+## Springboot
+[documentation officielle 2.1.3](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/html/)
+
+# DB
+## Postgresql
+[postgresql commandes](https://www.postgresql.org/docs/9/app-psql.html)
