@@ -4,6 +4,7 @@ todo, rapatrier ici
 ## Vue.js
 [vues.js doc officielle exemples](https://vuejs.org/v2/examples/)
 
+[Vue.js Devtools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=fr)
 
 # Backend
 ## Springboot
