@@ -1,0 +1,19 @@
+# Commandes d'execution des scripts sql
+
+Date: 23-03-2018
+
+## Creation du user et de la base de donnée.
+
+vous aurez besoin de votre mot de passe utilisateur postgres et du chemin vers le fichier *useranddb.sql*
+
+```php
+>psql -U postgres -a -f "chemin_vers_useranddb.sql"
+```
+
+## creation des tables
+
+vous aurez besoin de votre mot de passe utilisateur(yourpass pour segdefaultapi),  du nom de la base de donnée crée plus haut (Forum) et du chemin vers le fichier *tables.sql*.
+
+```php
+>psql -U segdefaulapi -d Forum -a -f "chemin_vers_tables.sql"
+```
