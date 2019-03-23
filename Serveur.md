@@ -14,7 +14,13 @@ ssh heiguser@IP.IP.IP.IP
 sudo -u postgres -i 
 ```
 ### pour voir la liste des users
-
 ```sh
 sudo postgres -c '\du' 
 ```
+### Lancer les script sql 
+```sh
+sudo -u postgres -i 
+psql -a -f "/home/git/heigvd-pro-a-06/script_db/useranddb.sql"
+```
+
+
