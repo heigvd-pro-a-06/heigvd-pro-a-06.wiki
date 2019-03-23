@@ -1,6 +1,6 @@
 # Serveur
 
-## connection via ssh
+## connexion via ssh
 
-### widowns
+### Windows
 ![](sshconnection.PNG)
