@@ -8,6 +8,10 @@
 ssh heiguser@IP.IP.IP.IP
 ```
 
+## instalation faite
+* git
+* postgres 
+
 ## commande 
 ### pour avoir le rôle postegres 
 ```sh
