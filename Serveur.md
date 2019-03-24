@@ -35,7 +35,6 @@ locale -a
 pour installer une nouvelle (ici fr_CH) alors qu'elle n'est pas dans la liste faire 
 ```sh
 sudo locale-gen fr_CH
-sudo locale-gen fr_CH
 ```
 Il faut ensuite redemarer le service postgres
 ```sh
