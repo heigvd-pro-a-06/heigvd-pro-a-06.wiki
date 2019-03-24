@@ -10,7 +10,8 @@ ssh heiguser@IP.IP.IP.IP
 
 ## instalation faite
 * git
-* postgres 
+* postgres
+* nouvelle locale fr_CH
 
 ## commande 
 ### pour avoir le rôle postegres 
