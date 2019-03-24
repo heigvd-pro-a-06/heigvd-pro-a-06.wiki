@@ -21,9 +21,10 @@ Sinon: `npm run serve` depuis la racine du dossier segfault-vue
 Dans les deux cas, ça exécutera le serveur node avec notre app vue.js.
 
 # Structure de Vue.js
-## Template
+## Composants
+### Template
 * HTML brut
 * Interpolation 
 * Directives vue
-## Script
-## Style
+### Script
+### Style
