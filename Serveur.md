@@ -12,6 +12,7 @@ ssh heiguser@IP.IP.IP.IP
 * git
 * postgres
 * nouvelle locale fr_CH
+* maven
 
 ## commande 
 ### pour avoir le rôle postegres 
