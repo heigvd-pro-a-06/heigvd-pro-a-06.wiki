@@ -1,5 +1,5 @@
 # Guide de démarrage
-## Prérequis
+## Prérequis
 Il vous faudra...
 * Node.js
 * npm
