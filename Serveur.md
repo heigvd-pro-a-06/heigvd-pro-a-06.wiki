@@ -31,4 +31,8 @@ trouver celle installer sur la machine avec
 ```sh
 locale -a 
 ```
-
+pour installer une nouvelle (ici fr_CH) alors qu'elle n'est pas dans la liste faire 
+```sh
+sudo locale-gen fr_CH
+sudo locale-gen fr_CH
+```
