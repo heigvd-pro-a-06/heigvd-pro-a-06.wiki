@@ -24,7 +24,23 @@ Dans les deux cas, ça exécutera le serveur node avec notre app vue.js.
 ## Composants
 ### Template
 * HTML brut
-* Interpolation 
-* Directives vue
+* Interpolation
+
+Simplement lorsque l'on a `{{quelquechose}}` On peut remplacer ce texte par quelque chose de calculé dans la partie script 
+* Directives vue:
+```v-text
+v-html
+v-show
+v-if
+v-else
+v-else-if
+v-for
+v-on
+v-bind
+v-model
+v-pre
+v-cloak
+v-once
+```
 ### Script
 ### Style
