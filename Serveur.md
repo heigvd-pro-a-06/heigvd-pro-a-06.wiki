@@ -26,5 +26,9 @@ sudo postgres -c '\du'
 sudo -u postgres -i 
 psql -a -f "/home/git/heigvd-pro-a-06/script_db/useranddb.sql"
 ```
-
+### problème de locate
+trouver celle installer sur la machine avec 
+```sh
+locate -a 
+```
 
