@@ -41,8 +41,9 @@ Il faut ensuite redemarer le service postgres
 service postgres restart
 ```
 Attention cela ne suffit pas il faut que la database soit créer avec un encodage qui correspond au type ainsi que template0 qui permet d'avoir un encodage différent entre le script (UTF8 et la dataBase), pour notre base de donner voici nos option de locale, encodage, et template.
-
+```postgresql
     ENCODING = 'LATIN1'
     LC_COLLATE = 'fr_CH'
     LC_CTYPE = 'fr_CH'
     TEMPLATE template0
+```
