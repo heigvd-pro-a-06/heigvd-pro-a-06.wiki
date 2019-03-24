@@ -19,6 +19,14 @@ ssh heiguser@IP.IP.IP.IP
 ```sh
 sudo -u postgres -i 
 ```
+#### se connecter a une database 
+```sh
+sql Forum
+```
+##### info de connection
+```sh
+\conninfo
+```
 ### pour voir la liste des users
 ```sh
 sudo postgres -c '\du' 
