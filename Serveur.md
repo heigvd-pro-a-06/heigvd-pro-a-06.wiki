@@ -15,6 +15,12 @@ ssh heiguser@IP.IP.IP.IP
 * maven
 
 ## commande 
+### suprimer un dossier non vide
+```sh
+rm -r mydir
+```
+
+
 ### pour avoir le rôle postegres 
 ```sh
 sudo -u postgres -i 
