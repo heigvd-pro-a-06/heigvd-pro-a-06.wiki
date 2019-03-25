@@ -30,7 +30,6 @@
 </table>
 
 ## volume
-
 <table>
     <thead>
         <tr>
@@ -40,17 +39,15 @@
     </thead>
     <tbody>
         <tr>
-            <th>docker volume create pgdata</th>
-            <th align="center">creer un volume qui avec pgdata comme nom</th>
+            <td>docker volume create pgdata</td>
+            <td align="center">creer un volume qui avec pgdata comme nom</td>
         </tr>
         <tr>
-            <th>docker volume ls</th>
-            <th align="center">affiche la liste des volumes</th>
+            <td>docker volume ls</td>
+            <td align="center">affiche la liste des volumes</td>
         </tr>
-   </tbody>
+    </tbody>
 </table>
-
-
 
 ## other commande
 <table> 
