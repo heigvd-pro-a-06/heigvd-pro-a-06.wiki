@@ -29,3 +29,17 @@ vous aurez besoin de votre mot de passe utilisateur(yourpass pour segdefaultapi)
 >psql Forum segfaultapi -f tables.sql
 ```
  
+# Commandes utiles dans une ligne de commandes *SQL*
+
+### Afficher toutes les db:
+
+`\l`
+
+### Se connecter sur une db en particulier
+
+`\connect <nom-db>`
+
+### Afficher toutes les relations: (tables)
+
+`\dt`
+
