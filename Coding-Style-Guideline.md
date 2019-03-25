@@ -1,7 +1,8 @@
 # Guides de styles du projet
 
 ## SQL
-* todo
+voir la page suivante:
+[Guide de Style SQL](Sql-coding-style-guide)
 ## Java
 voir la page suivante:
 [Guide de Style Java](Guide-de-Style-Java)
