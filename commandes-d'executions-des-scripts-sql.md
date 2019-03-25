@@ -23,3 +23,9 @@ vous aurez besoin de votre mot de passe utilisateur(yourpass pour segdefaultapi)
 ```php
 >psql -U segdefaulapi -d Forum -a -f "chemin_vers_tables.sql"
 ```
+
+*A fonctionné sur OSX:*
+```
+>psql Forum segfaultapi -f tables.sql
+```
+ 
