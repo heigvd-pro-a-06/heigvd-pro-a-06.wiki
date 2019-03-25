@@ -10,6 +10,12 @@ vous aurez besoin de votre mot de passe utilisateur postgres et du chemin vers l
 >psql -U postgres -a -f "chemin_vers_useranddb.sql"
 ```
 
+*A fonctionné sur OSX:*
+```
+>psql postgres <superuser> -f useranddb_osx.sql
+```
+
+
 ## création des tables
 
 vous aurez besoin de votre mot de passe utilisateur(yourpass pour segdefaultapi),  du nom de la base de donnée crée plus haut (Forum) et du chemin vers le fichier *tables.sql*.
