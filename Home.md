@@ -26,3 +26,8 @@ Projet semestriel heig-vd. Index du wiki
 * [Guide API REST](Guide-API-REST)
 * [Guide de démarrage Vue.js](Guide-de-démarrage-Vue.js)
 * [Guide de Style Java](Guide-de-Style-Java)
+
+## Autre
+
+* [Liens utiles](Liens-utiles)
+* [Versions](Versions)
