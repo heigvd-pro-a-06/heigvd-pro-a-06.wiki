@@ -43,6 +43,6 @@ vous aurez besoin de votre mot de passe utilisateur(yourpass pour segdefaultapi)
 
 `\dt`
 
-### Afficher les utilisateurs
+### Afficher les utilisateurs
 
 `\du`
