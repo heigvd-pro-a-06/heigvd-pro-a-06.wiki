@@ -13,6 +13,8 @@ Pour une vue d'ensemble consulter:
 * Commit, Push sa branch
 * Créer une PR [WIP] ou [TOREVIEW]
 
+> Vous pouvez également créer vos propres issues / tâches et proposer vos PR. 
+
 **Ne pas merge soi-même sur master**
 
 ## Conception
