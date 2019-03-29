@@ -17,6 +17,10 @@ Pour une vue d'ensemble consulter:
 
 **Ne pas merge soi-même sur master**
 
+### Un problème constaté? Une chose manque au projet?
+
+> Vous êtes libres d'ajouter issue + tâche 
+
 ## Conception
 
 * [Architecture du projet](Architecture-du-projet)
