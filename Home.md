@@ -23,6 +23,7 @@ Pour une vue d'ensemble consulter:
 * [Schema relationnel base de donnée](schema-relationnel-base-de-donnée)
 * [UML](UML)
 * [Use case diagram](usecase)
+* [Maquette](https://xd.adobe.com/view/6c0e871c-8fc5-4e84-7e3c-141c83119c5e-1a3f/)
 
 ## Guides
 
