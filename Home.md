@@ -6,6 +6,15 @@ Se référer au Trello, aux issues sur le git.
 Pour une vue d'ensemble consulter:
 [Assignations](Assignations)
 
+### Workflow
+* Vérifier les tâches à effectuer sur le Trello et les issues sur le git.
+* Pull upstream master
+* Créer une fb-<api/vue/db/etc>-featureÀImplementer
+* Commit, Push sa branch
+* Créer une PR [WIP] ou [TOREVIEW]
+
+**Ne pas merge soi-même sur master**
+
 ## Conception
 
 * [Architecture du projet](Architecture-du-projet)
