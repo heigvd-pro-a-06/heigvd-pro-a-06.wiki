@@ -1,0 +1,18 @@
+## Assignations actuelles:
+| Qui                | Quoi ?   |
+|--------------------|----------|
+| youndzoFrancine    | api, vue |
+| tiagoquin          | vue, api |
+| CrescenceK         | api, psql|
+| AlexandreGabrielli | db       |
+| cedriclankeu       | api, psql|
+| Maxcaduff          | vue, api |
+
+# Pile de *Milestones*:
+## 8 Avril
+### api
+Création du model complet avec des routes de bases (create, delete, getById). L'api doit fonctionner sans log-in.
+### psql
+Validation de la db par des scripts pour tester sa robustesse
+### vue  
+Création de la structure de base du projet. Sans liens avec l'api
