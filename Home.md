@@ -1,16 +1,10 @@
 # Wiki
 Projet semestriel heig-vd. Index du wiki
-## Assignations actuelles:
-| Qui                | Quoi ?   |
-|--------------------|----------|
-| youndzoFrancine    | api, vue |
-| tiagoquin          | vue, api |
-| CrescenceK         | api, psql|
-| AlexandreGabrielli | ?        |
-| cedriclankeu       | api, psql|
-| Maxcaduff          | vue, api |
 
- 
+## Organisation
+Se référer au Trello, aux issues sur le git.
+Pour une vue d'ensemble consulter:
+[Assignations](Assignations)
 
 ## Conception
 
