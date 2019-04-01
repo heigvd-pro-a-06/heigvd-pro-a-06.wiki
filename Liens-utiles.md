@@ -15,3 +15,9 @@ todo, rapatrier ici
 # DB
 ## Postgresql
 [postgresql commandes](https://www.postgresql.org/docs/9/app-psql.html)
+
+# GPA
+[Annotation GPA](http://www.leppf.com/v02/spip.php?article48)
+
+# Swagger
+[Setting Up Swagger 2 with a Spring REST API](https://www.baeldung.com/swagger-2-documentation-for-spring-rest-api)
