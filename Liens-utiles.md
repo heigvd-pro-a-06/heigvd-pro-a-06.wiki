@@ -18,6 +18,7 @@ todo, rapatrier ici
 
 # GPA
 [Annotation GPA](http://www.leppf.com/v02/spip.php?article48)
+
 [Comment mapper l'entité Vote en Annotation GPA](http://www.leppf.com/v02/spip.php?article51)
 
 # Swagger
