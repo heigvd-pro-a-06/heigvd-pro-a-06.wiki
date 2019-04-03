@@ -11,7 +11,9 @@ Il y a trois méthodes pour créer un projet Vue:
 * En utilisant Vue UI (Démarrer depuis la console, permet de faire quelques trucs en interface graphique).
 
 ## Récupérer le projet
-Dans la console: 
+Dans la console:
+`npm install` pour récupérer les dépendances présentes dans le package.json
+ 
 `vue ui`
 Ensuite, importer le projet segfault-vue.
 Dans tâches: serve et démarrer la tâche.
