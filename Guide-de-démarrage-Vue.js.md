@@ -44,3 +44,9 @@ v-once
 ```
 ### Script
 ### Style
+
+# Axios
+## Récupérer des données
+Pour que Axios puisse récupérer des données sur l'API:
+La route demandé doit avoir `@CrossOrigin(origins = "http://<adresse>:<port>")`
+pour permettre les CrossOrigin
