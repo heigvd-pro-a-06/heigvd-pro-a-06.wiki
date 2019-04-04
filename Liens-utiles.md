@@ -8,6 +8,9 @@ todo, rapatrier ici
 *À installer pour bosser sur le frontend*
 
 [Axios, consommer des API](https://fr.vuejs.org/v2/cookbook/using-axios-to-consume-apis.html#Travailler-avec-des-erreurs)
+
+[Vue router](https://router.vuejs.org/guide/)
+*Gérer la navigation entre les parties de l'application*
 # Backend
 ## Springboot
 [documentation officielle 2.1.3](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/html/)
