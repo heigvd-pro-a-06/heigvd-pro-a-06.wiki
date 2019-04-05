@@ -11,6 +11,8 @@ todo, rapatrier ici
 
 [Vue router](https://router.vuejs.org/guide/)
 *Gérer la navigation entre les parties de l'application*
+
+[Props vs Data in Vue](http://michaelnthiessen.com/vue-props-vs-data/)
 # Backend
 ## Springboot
 [documentation officielle 2.1.3](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/html/)
