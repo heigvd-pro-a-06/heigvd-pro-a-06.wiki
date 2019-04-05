@@ -21,7 +21,7 @@ vous aurez besoin de votre mot de passe utilisateur postgres et du chemin vers l
 vous aurez besoin de votre mot de passe utilisateur(yourpass pour segdefaultapi),  du nom de la base de donnée crée plus haut (Forum) et du chemin vers le fichier *tables.sql*.
 
 ```php
->psql -U segdefaulapi -d Forum -a -f "chemin_vers_tables.sql"
+>psql -U segfaultapi -d Forum -a -f "chemin_vers_tables.sql"
 ```
 
 *A fonctionné sur OSX:*
