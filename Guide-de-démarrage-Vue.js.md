@@ -45,6 +45,14 @@ v-cloak
 v-once
 ```
 ### Script
+
+La partie Script concerne la logique d'un composant Vue.
+
+Data vs Props
+* Data: la mémoire interne d'un composant
+* Props: Pour passer des données vers un composant enfant
+
+source: [Props vs Data in Vue](http://michaelnthiessen.com/vue-props-vs-data/)
 ### Style
 
 # Axios
