@@ -21,12 +21,14 @@ todo, rapatrier ici
 ## Springboot
 [documentation officielle 2.1.3](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/html/)
 
+[SpringBoot Security](https://youtu.be/EPd-u8ibXBY)
+
 # DB
 ## Postgresql
 [postgresql commandes](https://www.postgresql.org/docs/9/app-psql.html)
 
-# GPA
-[Annotation GPA](http://www.leppf.com/v02/spip.php?article48)
+# JPA
+[Annotation JPA](http://www.leppf.com/v02/spip.php?article48)
 
 [Comment mapper l'entité Vote en Annotation GPA](http://www.leppf.com/v02/spip.php?article51)
 
