@@ -13,6 +13,10 @@ todo, rapatrier ici
 *Gérer la navigation entre les parties de l'application*
 
 [Props vs Data in Vue](http://michaelnthiessen.com/vue-props-vs-data/)
+
+[Vue JS Crash Course - 2019](https://youtu.be/Wy9q22isx3U)
+
+[Vuex Crash Course | State Management](https://youtu.be/5lVQgZzLMHc)
 # Backend
 ## Springboot
 [documentation officielle 2.1.3](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/html/)
