@@ -37,6 +37,9 @@ vous aurez besoin de votre mot de passe utilisateur(yourpass pour segdefaultapi)
 
 ### Se connecter sur une db en particulier
 
+sur windows:
+` psql Forum  segfaultapi`
+
 `\connect <nom-db>`
 
 ### Afficher toutes les relations: (tables)
