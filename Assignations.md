@@ -9,6 +9,18 @@
 | Maxcaduff          | vue, api |
 
 # Pile de *Milestones*:
+## 27 Avril
+### api
+* Ajouter user
+* Faire les liens entre les objets (les jointures)
+* Authentification, sécurité <- Quelqu'un doit commencer à regarder comment on se connecte etc.
+### psql
+* Je crois que c'est bon? À confirmer
+### vue  
+* Vuex 
+* Page d'écriture d'une discussion/sujet
+* Page avec une question/sujet et ses réponses.
+
 ## 8 Avril
 ### api
 Création du model complet avec des routes de bases (create, delete, getById). L'api doit fonctionner sans log-in.
