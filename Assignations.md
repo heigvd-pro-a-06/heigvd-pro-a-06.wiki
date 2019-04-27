@@ -14,6 +14,7 @@
 * Ajouter user
 * Faire les liens entre les objets (les jointures)
 * Authentification, sécurité <- Quelqu'un doit commencer à regarder comment on se connecte etc.
+* Créer des tests unitaires pertinents pour la db (voir tests unitaires exprès pour Spring Boot)
 ### psql
 * Je crois que c'est bon? À confirmer
 ### vue  
