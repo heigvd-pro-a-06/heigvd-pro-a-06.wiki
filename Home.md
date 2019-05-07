@@ -1,6 +1,8 @@
 # Wiki
 Projet semestriel heig-vd. Index du wiki
 
+Si vous voulez contribuer au rapport final: [Rapport](Rapport)
+
 ## Organisation
 Se référer au Trello, aux issues sur le git.
 Pour une vue d'ensemble consulter:
