@@ -32,5 +32,7 @@ todo, rapatrier ici
 
 [Comment mapper l'entité Vote en Annotation GPA](http://www.leppf.com/v02/spip.php?article51)
 
+[methodes auto générés](https://stackabuse.com/guide-to-spring-data-jpa)
+
 # Swagger
 [Setting Up Swagger 2 with a Spring REST API](https://www.baeldung.com/swagger-2-documentation-for-spring-rest-api)
