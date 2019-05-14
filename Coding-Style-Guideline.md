@@ -1,14 +1,17 @@
 # Guides de styles du projet
 
 ## SQL
-* todo
+voir la page suivante:
+[Guide de Style SQL](Sql-coding-style-guide)
 ## Java
 voir la page suivante:
 [Guide de Style Java](Guide-de-Style-Java)
 ***
-## Javascript
-* todo
+## Vue.js
+[Convetions officielles](https://fr.vuejs.org/v2/style-guide/)
 ## CSS
+> Utiliser sass/scss pour vos styles
+* Utiliser des variables pour stocker les styles récurents
 * todo
 
 # wiki gitHub 
