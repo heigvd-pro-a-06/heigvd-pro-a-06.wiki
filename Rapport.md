@@ -49,15 +49,15 @@ to_complete
 
 Voici notre diagramme de Gannt pour la planification initiale du projet
 
-![planif1](/home/chadanlo/pro/heigvd-pro-a-06.wiki/fichier source/planif1.PNG)
+![planif1](fichier source/planif1.PNG)
 
-![planif2](/home/chadanlo/pro/heigvd-pro-a-06.wiki/fichier source/planif2.PNG)
+![planif2](fichier source/planif2.PNG)
 
 Nous avons relativement bien réussi à nous y tenir. Heureusement, les différentes tâches comportaient des marges dont nous avons eu besoin pour corriger certaines erreurs.
 
 Pour la gestion de l'avancement du projet, nous avons utilisé l'outil en ligne Trello qui permet de faire du "Kanban". 
 
-![trello](/home/chadanlo/pro/heigvd-pro-a-06.wiki/fichier source/trello.PNG)
+![trello](fichier source/trello.PNG)
 
 Nous avons ainsi pu réduire les tâches à réaliser à une petite granularité pour avancer de manière incrémentale. Aussi, nous avons utilisé le système de issues de Github en complètement. Entre ces deux outils complémentaires, plus d'une centaines de tâches ont été réalisés.  
 
@@ -81,7 +81,7 @@ Pour l'interface, nous avions le choix entre Thymeleaf (moteur de template Java 
 
 ### Architecture du projet 
 
-![architecture](/home/chadanlo/pro/heigvd-pro-a-06.wiki/fichier%20source/architecture.png)
+![architecture](fichier%20source/architecture.png)
 
 Notre projet se découpe en trois partie majeures:
 
