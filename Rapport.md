@@ -98,10 +98,23 @@ Notre projet se découpe en trois partie majeures:
    Un framework écrit en javascript qui utilise une logique de composants pour fournir une interface réactive et dynamique.
 
 ## Base de données
+## Base de données
+
+### choix implémentions
+
+Nous avions le choix entre plusieurs alternatives pour stocker nos données : une base de données classique (Postgress, MySQL,) une base de données orientées graphe (ArangoDB & GraphQL), laisser notre API rest générer la base de données.
+
+Nous avons très vite écarté le choix d’une base de données orientées graphe car avec notre projet nous n'avons pas le problème de de retour de données insuffisants (*under-fetching*) ou surnuméraires (*over-fetching*) à part au niveau de la pagination des messages que nous pouvons gérer autrement sans déployer une base de données orientées graphe.
+
+Dans notre projet nous avons choisi de ne pas générer automatiquement la base de données par l'API rest bien que cela soit réalisable, nous avons fait ce choix car nous désirions, à des fins pédagogiques, être sûr de ce qui se passe entre la base de données et l'api mais aussi de mieux maîtriser les différentes relations entre nos différentes entités à stocker. 
+
+Nous avons aussi choisi de n'effectuer aucun trigger ni procédure dans notre base de données et laissons tout cela à l'API afin de facilité un potentiel maintien de l'application et mieux répartir les taches au sein du groupe. 
 
 ### UML et Use Case
 
-to_complete
+![UML](.\fichier source\UML.PNG)
+
+Pour plus d'information nous vous prions de vous référer au document UML.md
 
 ### Schéma relationnel
 
