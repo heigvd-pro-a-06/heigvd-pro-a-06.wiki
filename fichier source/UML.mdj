@@ -3051,8 +3051,8 @@
 								"$ref": "AAAAAAFF+qBtyKM79qY="
 							},
 							"font": "Arial;13;0",
-							"left": 320,
-							"top": 360,
+							"left": 368,
+							"top": 368,
 							"width": 225,
 							"height": 51,
 							"text": "un Utilisateur ne peut pas supprimer un message ou une discussion dont il n est pas l auteur"
@@ -3070,7 +3070,7 @@
 							"tail": {
 								"$ref": "AAAAAAFpcrSEm7eKuFA="
 							},
-							"points": "480:609;480:552;449:552;449:410"
+							"points": "480:609;480:418"
 						},
 						{
 							"_type": "UMLAssociationView",

@@ -1,6 +1,9 @@
 # Serveur
 
-## connection via ssh
+## connexion via ssh
 
-### widowns
-![](sshconnection.PNG)
+### Windows
+
+```sh
+ssh heiguser@IP.IP.IP.IP
+```
