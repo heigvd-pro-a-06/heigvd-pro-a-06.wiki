@@ -47,15 +47,19 @@ to_complete
 
 ## Déroulement du projet
 
-### Planification
+Voici notre diagramme de Gannt pour la planification initiale du projet
 
-to_complete - 
+![planif1](/home/chadanlo/pro/heigvd-pro-a-06.wiki/fichier source/planif1.PNG)
 
-#### Diagramme de Gannt
+![planif2](/home/chadanlo/pro/heigvd-pro-a-06.wiki/fichier source/planif2.PNG)
 
-to_complete
+Nous avons relativement bien réussi à nous y tenir. Heureusement, les différentes tâches comportaient des marges dont nous avons eu besoin pour corriger certaines erreurs.
 
-#### Utilisation du Trello
+Pour la gestion de l'avancement du projet, nous avons utilisé l'outil en ligne Trello qui permet de faire du "Kanban". 
+
+![trello](/home/chadanlo/pro/heigvd-pro-a-06.wiki/fichier source/trello.PNG)
+
+Nous avons ainsi pu réduire les tâches à réaliser à une petite granularité pour avancer de manière incrémentale. Aussi, nous avons utilisé le système de issues de Github en complètement. Entre ces deux outils complémentaires, plus d'une centaines de tâches ont été réalisés.  
 
 to_complete
 
@@ -65,19 +69,47 @@ statistiques diverses, screenshots, etc.
 
 # Conception
 
-## Architecture du projet
+## Choix des technologies utilisées
+
+Pour notre application de forum, nous avions besoin de gérer la persistance des données, de gérer la logique métier et de mettre en avant une interface accessible. 
+
+Pour la base de données notre choix s'est porté assez naturellement sur PostgreSQL. C'est  un choix robuste et recommandé par les enseignants. De plus, l'approche générale reste très similaire à MySQL sur lequel nous avions déjà de l'expérience par le cours de BDR. Une autre alternative aurait été d'utiliser une base de données Graphes. Elle aurait pu présenter des avantages conséquents si le volume de relations était très important (de la magnitude d'un réseau sociale), mais le manque d'expérience nous a finalement préféré une voie plus sage. 
+
+Il restait alors à décider de la partie backend. Plusieurs alternatives existaient tel que J2EE, Play, Springboot ou même une alternative en PHP. Cette dernière a été immédiatement repoussée afin de lui préférer un framework en Java, comme chaque membre du groupe était relativement expérimenté et que l'environnement était connu. J2EE a été écarté car trop impressionnant, Play aurait été une alternative convenable mais ce sera Springboot qui lui sera préféré. 
+
+Pour l'interface, nous avions le choix entre Thymeleaf (moteur de template Java pour HTML) ou l'un des fameux framework frontend qui sont Angular, React et Vue.js. La deuxième approche nous permettait de davantage découpler backend et frontend. En revanche, Angular et React nous paraissaient trop difficiles à appréhender et ce sera alors Vue.js qui sera choisit. Sa documentation de qualité et sa facilité ont finit par nous convaincre.
+
+### Architecture du projet 
+
+![architecture](/home/chadanlo/pro/heigvd-pro-a-06.wiki/fichier%20source/architecture.png)
+
+Notre projet se découpe en trois partie majeures:
+
+1. Une base de données PostgreSQL
+
+   La base de données qui assure la persistance. 
+
+2. Une API Springboot
+   * Elle est chargé de faire des requêtes à la base de données
+   * Mais également de servir des routes http pour exposer des ressources.
+
+3. Une application web Vue.js
+
+   Un framework écrit en javascript qui utilise une logique de composants pour fournir une interface réactive et dynamique.
+
+## Base de données
+
+### UML et Use Case
 
 to_complete
 
-## UML et Use Case
+### Schéma relationnel
 
 to_complete
 
-## Schéma relationnel
+## Application front end
 
-to_complete
-
-## Maquette
+### Maquette
 
 to_complete
 
@@ -101,9 +133,25 @@ to_complete, un par personne?
 
 ### Dépendances / Prérequis
 
-to_complete
+PostgreSQL 9.6.12
 
-### Guide
+Java JDK 11 
+
+Springboot 2.1.3 
+
+Voir pom.xml pour les dépendances supplémentaires du backend.
+
+
+
+Node.js 11.11.0 
+
+npm 6.9.0 
+
+Vue.js 3.5.1 
+
+Voir package.json pour les dépendances supplémentaires du frontend.
+
+### Build et installation
 
 to_complete
 
