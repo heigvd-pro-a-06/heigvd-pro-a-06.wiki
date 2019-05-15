@@ -63,6 +63,16 @@
 ]
 ```
 
+/create
+
+```
+    {
+        "upVote": true,
+        "messageID": 12,
+        "utilisateurID": 1
+        }
+```
+
 ---
 
 ## Api spec: (proposition)
