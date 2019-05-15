@@ -1,6 +1,68 @@
 # Guide pour faire une bonne API REST
 
-## Api spec:
+## Api spec: (disponible)
+
+### /discussions:
+
+/all 
+```
+[
+    {
+        "sujet":, 
+        "messageID":,
+        "score":,
+        "auteur":, {
+            "utilisateurID":
+            "nomUtilisateur": 
+        },
+        "messageDate":
+    }, etc..
+]
+```
+
+/create
+
+```json
+{
+    "sujet": ,
+    "contenu": ,
+    "utilisateurID": 
+}
+```
+
+### /tags
+/all
+```json
+[
+    {
+        "tagId":,
+        "nom": ,
+        "prioritaire": ,
+        "rang":
+    },
+```
+
+### /votes
+
+*Les deux retournent quelque chose formaté pareil*
+
+/all
+
+/{id}
+```
+[
+    {
+        "upVote": ,
+        "messageID": ,
+        "utilisateurID":,
+        "messageScore":
+    }, etc...
+]
+```
+
+---
+
+## Api spec: (proposition)
 
 /Users:
 
@@ -94,6 +156,7 @@
 		returns: 200 | 500 { error:"error msg"  }
 
 
+---
 
 ## Des noms, pas des verbes
 `/discussions`
