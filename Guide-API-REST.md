@@ -41,6 +41,9 @@
         "rang":
     },
 ```
+/create
+
+*Même format que le /all*
 
 ### /votes
 
