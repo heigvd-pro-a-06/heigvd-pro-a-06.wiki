@@ -29,6 +29,19 @@
     "utilisateurID": 
 }
 ```
+### /messages
+
+*Répondre à un message spécifique*
+
+/create 
+
+```
+    {
+        "contenu": "yoyoyoyoyoyo",
+        "messageID": 23,
+        "utilisateurID": 1
+   }
+```
 
 ### /tags
 /all
