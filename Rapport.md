@@ -98,7 +98,7 @@ Notre projet se découpe en trois partie majeures:
    Un framework écrit en javascript qui utilise une logique de composants pour fournir une interface réactive et dynamique.
 
 ## Base de données
-## Base de données
+
 
 ### choix implémentions
 
@@ -108,11 +108,13 @@ Nous avons très vite écarté le choix d’une base de données orientées grap
 
 Dans notre projet nous avons choisi de ne pas générer automatiquement la base de données par l'API rest bien que cela soit réalisable, nous avons fait ce choix car nous désirions, à des fins pédagogiques, être sûr de ce qui se passe entre la base de données et l'api mais aussi de mieux maîtriser les différentes relations entre nos différentes entités à stocker. 
 
+----- to review (on utlise les procédures stockées)
+Nous avons rencontré pas mal de difficultés dans l'écriture des triggers postgres, mais nous avons trouvé un moyen de résoudre le problème des déclencheurs au moyen des procédures stockées et ainsi limiter les requêtes au niveau de la base de données.
 Nous avons aussi choisi de n'effectuer aucun trigger ni procédure dans notre base de données et laissons tout cela à l'API afin de facilité un potentiel maintien de l'application et mieux répartir les taches au sein du groupe. 
 
 ### UML et Use Case
 
-![UML](.\fichier source\UML.PNG)
+![UML](fichier%20source/UML.PNG)
 
 Pour plus d'information nous vous prions de vous référer au document UML.md
 
