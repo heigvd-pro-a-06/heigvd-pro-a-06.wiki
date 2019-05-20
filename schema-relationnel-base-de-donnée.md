@@ -3,43 +3,53 @@ Date  : 16. Mars 2019
 
 # Relations
 
-Departement(<u>departementID</u>, nomDepartement)
 
-Roles(<u>roleID</u>, nomRole)
+Departement(<u>departement_id</u>, nom_departement)
 
-Utilisateur(<u>utilisateurID</u>, nomUtilisateur, mailUtilisateur, motDePasse, roleUtilisateur)
+Roles(<u>role_id</u>, nom_role)
+
+Utilisateur(<u>utilisateur_id</u>, nom_utilisateur, mail_utilisateur, mot_de_passe, role_utilisateur)
 
 *Utilisateur.roleUtilisateur reference Roles.roleID, not null.*
 
-Appartient(<u>departementIDt</u>, <u>utilisateurID</u>)
+Appartient(<u>departement_id</u>, <u>utilisateur_id</u>)
 
 *Appartient.departementID reference Departement.departementID, not null.*
 
 *Appartient.utilisateurID reference Utilisateur.utilisateurID, not null.*
 
-Discussion(<u>discussionID</u>, <u>msgRacineID</u>, utilisateurID)
+Discussion(<u>discussion_id</u>, sujet, msgracine_id, utilisateur_id)
 
 *Discussion.utilisateurID reference Utilisateur.utilisateurID, not null.* 
+
 *Discussion.msgRacineID reference Message.messageID, not null.*
 
-Messages(<u>messageID</u>, message, score, utilisateurID, discussionID, superMessageID)
+Message(<u>message_id</u>, date_creation, contenu, score, utilisateur_id, discussion_id, super_message_id).
 
-*Messages.utilisateurID reference Utilisateur.utilisateurID, not null.*
+*Message.utilisateurID reference Utilisateur.utilisateurID, not null.*
 
-*Messages.discussionID reference Discussion.discussionID,not null.*
+*Message.discussionID reference Discussion.discussionID,not null.*
 
-*Messages.superMessageID reference Messages.messageID, nullable.*
+*Message.superMessageID reference Message.messageID, nullable.*
 
-Vote(<u>IDmsg,</u> <u>IDuser</u>).
+Message_family(<u>message_parent</u>,<u>message_fils</u>).
+
+*Message_family.message_parent reference Message.message_id, not null.*
+
+*Message_family.message_fils reference Message.message_id,not null.*
+
+Vote(<u>message_id</u>, <u>utilisateur_id</u>, up_vote).
 
 *Vote.IDmsg reference Messages.IDmsg, not null.*
 
 *Vote.IDuser reference Users.IDuser, not null.*
 
-Est_Lié(<u>discussionID</u>, valeur)
-*Est_Lié.discussionID reference Discussion.discussionID, NOT NULL*
-*Est_Lié.valeur reference Tag.valeur*
+Est_Lier(<u>discussion_id</u>, <u>tag_id</u>)
 
-Tag(valeur, prioritaire, rang).
+*Est_Lié.discussionID reference Discussion.discussionID, NOT NULL*
+
+*Est_Lié.valeur reference Tag.tag_id*
+
+Tag(<u>tag_id</u>, nom, prioritaire, rang).
 
 
