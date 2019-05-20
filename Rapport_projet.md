@@ -1,0 +1,175 @@
+# Rapport
+
+*Format temporaire pour la rédaction, après on passera sur quelque chose de plus propre*
+
+*todos: cette section est à retirer à la fin*
+
+> - Mettre en œuvre un maximum de notions acquises dans les cours qui précèdent
+> - Acquérir des connaissances techniques / scientifiques nouvelles
+> - Prendre conscience des difficultés liées au travail en groupe (organisation, planification, communication)
+> - Livrer un projet : propre, documenté et opérationnel
+>
+> 
+>
+> Le rapport final inclut le manuel utilisateur, manuel d'installation et de la documentation
+>
+> - Pour vos rapports (principal, manuel utilisateur / d'installation), pensez à:
+>   - Structurer la documentation et fournir une table des matières
+>   - Etre bref / simple, mais précis
+>   - Soigner la rédaction (grammaire et orthographe)
+>   - Soigner la présentation (numérotation des chapitres et sous-chapitres, en-tête, pied-de- page, numérotation des pages, liste des figures…)
+>   - Vérifier que les figures sont facilement lisibles
+>   - Numéroter et donner une description des figures
+>   - Prendre position, justifier vos choix parmi les alternatives existantes
+> - Une fois vos rapports écrits, faites-les relire / corriger par vos camarades !
+
+___
+
+*ici table des matières*
+
+to_complete
+
+---
+
+# Introduction
+
+## Contexte
+
+to_complete
+
+## Objectifs
+
+to_complete
+
+## Besoins
+
+to_complete
+
+## Déroulement du projet
+
+Voici notre diagramme de Gannt pour la planification initiale du projet
+
+![planif1](fichier%20source/planif1.PNG)
+
+![planif2](fichier%20source/planif2.PNG)
+
+Nous avons relativement bien réussi à nous y tenir. Heureusement, les différentes tâches comportaient des marges dont nous avons eu besoin pour corriger certaines erreurs.
+
+Pour la gestion de l'avancement du projet, nous avons utilisé l'outil en ligne Trello qui permet de faire du "Kanban". 
+
+![trello](fichier%20source/trello.PNG)
+
+Nous avons ainsi pu réduire les tâches à réaliser à une petite granularité pour avancer de manière incrémentale. Aussi, nous avons utilisé le système de issues de Github en complètement. Entre ces deux outils complémentaires, plus d'une centaines de tâches ont été réalisés.  
+
+to_complete
+
+statistiques diverses, screenshots, etc.
+
+À placer dans une partie bilan / conclusion?
+
+# Conception
+
+## Choix des technologies utilisées
+
+Pour notre application de forum, nous avions besoin de gérer la persistance des données, de gérer la logique métier et de mettre en avant une interface accessible. 
+
+Pour la base de données notre choix s'est porté assez naturellement sur PostgreSQL. C'est  un choix robuste et recommandé par les enseignants. De plus, l'approche générale reste très similaire à MySQL sur lequel nous avions déjà de l'expérience par le cours de BDR. Une autre alternative aurait été d'utiliser une base de données Graphes. Elle aurait pu présenter des avantages conséquents si le volume de relations était très important (de la magnitude d'un réseau sociale), mais le manque d'expérience nous a finalement préféré une voie plus sage. 
+
+Il restait alors à décider de la partie backend. Plusieurs alternatives existaient tel que J2EE, Play, Springboot ou même une alternative en PHP. Cette dernière a été immédiatement repoussée afin de lui préférer un framework en Java, comme chaque membre du groupe était relativement expérimenté et que l'environnement était connu. J2EE a été écarté car trop impressionnant, Play aurait été une alternative convenable mais ce sera Springboot qui lui sera préféré. 
+
+Pour l'interface, nous avions le choix entre Thymeleaf (moteur de template Java pour HTML) ou l'un des fameux framework frontend qui sont Angular, React et Vue.js. La deuxième approche nous permettait de davantage découpler backend et frontend. En revanche, Angular et React nous paraissaient trop difficiles à appréhender et ce sera alors Vue.js qui sera choisit. Sa documentation de qualité et sa facilité ont finit par nous convaincre.
+
+### Architecture du projet 
+
+![architecture](fichier%20source/architecture.png)
+
+Notre projet se découpe en trois partie majeures:
+
+1. Une base de données PostgreSQL
+
+   La base de données qui assure la persistance. 
+
+2. Une API Springboot
+   * Elle est chargé de faire des requêtes à la base de données
+   * Mais également de servir des routes http pour exposer des ressources.
+
+3. Une application web Vue.js
+
+   Un framework écrit en javascript qui utilise une logique de composants pour fournir une interface réactive et dynamique.
+
+## Base de données
+## Base de données
+
+### choix implémentions
+
+Nous avions le choix entre plusieurs alternatives pour stocker nos données : une base de données classique (Postgress, MySQL,) une base de données orientées graphe (ArangoDB & GraphQL), laisser notre API rest générer la base de données.
+
+Nous avons très vite écarté le choix d’une base de données orientées graphe car avec notre projet nous n'avons pas le problème de de retour de données insuffisants (*under-fetching*) ou surnuméraires (*over-fetching*) à part au niveau de la pagination des messages que nous pouvons gérer autrement sans déployer une base de données orientées graphe.
+
+Dans notre projet nous avons choisi de ne pas générer automatiquement la base de données par l'API rest bien que cela soit réalisable, nous avons fait ce choix car nous désirions, à des fins pédagogiques, être sûr de ce qui se passe entre la base de données et l'api mais aussi de mieux maîtriser les différentes relations entre nos différentes entités à stocker. 
+
+Nous avons aussi choisi de n'effectuer aucun trigger ni procédure dans notre base de données et laissons tout cela à l'API afin de facilité un potentiel maintien de l'application et mieux répartir les taches au sein du groupe. 
+
+### UML et Use Case
+
+![UML](./fichier%20source/UML.PNG)
+
+Pour plus d'information nous vous prions de vous référer au document UML.md
+
+### Schéma relationnel
+
+to_complete
+
+## Application front end
+
+### Maquette
+
+to_complete
+
+# Réalisation
+
+to_complete
+
+# Bilan
+
+## Connaissances acquises
+
+to_complete
+
+## Bilans personnels
+
+to_complete, un par personne?
+
+# Annexes
+
+## Manuel d'installation
+
+### Dépendances / Prérequis
+
+PostgreSQL 9.6.12
+
+Java JDK 11 
+
+Springboot 2.1.3 
+
+Voir pom.xml pour les dépendances supplémentaires du backend.
+
+
+
+Node.js 11.11.0 
+
+npm 6.9.0 
+
+Vue.js 3.5.1 
+
+Voir package.json pour les dépendances supplémentaires du frontend.
+
+### Build et installation
+
+to_complete
+
+## Manuel d'utilisation
+
+to_complete
+
+
