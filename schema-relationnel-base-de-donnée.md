@@ -3,43 +3,49 @@ Date  : 16. Mars 2019
 
 # Relations
 
-Departement(<u>departementID</u>, nomDepartement)
+Departement(<u>departement_id</u>, nom_departement)
 
-Roles(<u>roleID</u>, nomRole)
+Role(<u>role_id</u>, nom_role)
 
-Utilisateur(<u>utilisateurID</u>, nomUtilisateur, mailUtilisateur, motDePasse, roleUtilisateur)
+Utilisateur(<u>utilisateur_id</u>, nom_utilisateur, mail_utilisateur, mot_de_passe, role_utilisateur)
 
-*Utilisateur.roleUtilisateur reference Roles.roleID, not null.*
+*Utilisateur.role_utilisateur reference Role.role_id, not null.*
 
-Appartient(<u>departementIDt</u>, <u>utilisateurID</u>)
+Appartient(<u>departement_id</u>, <u>utilisateur_id</u>)
 
-*Appartient.departementID reference Departement.departementID, not null.*
+*Appartient.departement_id reference Departement.departement_id, not null.*
 
-*Appartient.utilisateurID reference Utilisateur.utilisateurID, not null.*
+*Appartient.utilisateur_id reference Utilisateur.utilisateur_id, not null.*
 
-Discussion(<u>discussionID</u>, <u>msgRacineID</u>, utilisateurID)
+Discussion(<u>discussion_id</u>, sujet, msgracine_id, utilisateur_id)
 
-*Discussion.utilisateurID reference Utilisateur.utilisateurID, not null.* 
-*Discussion.msgRacineID reference Message.messageID, not null.*
+*Discussion.utilisateur_id reference Utilisateur.utilisateur_id, not null.* 
 
-Messages(<u>messageID</u>, message, score, utilisateurID, discussionID, superMessageID)
+*Discussion.msgracine_id reference Message.message_id, not null.*
 
-*Messages.utilisateurID reference Utilisateur.utilisateurID, not null.*
+Messages(<u>message_id</u>, date_creation, contenu, score, utilisateur_id, discussion_id, super_message_id)
 
-*Messages.discussionID reference Discussion.discussionID,not null.*
+*Messages.utilisateur_id reference Utilisateur.utilisateur_id, not null.*
 
-*Messages.superMessageID reference Messages.messageID, nullable.*
+*Messages.discussion_id reference Discussion.discussion_id,not null.*
 
-Vote(<u>IDmsg,</u> <u>IDuser</u>).
+*Messages.super_message_id reference Messages.message_id, nullable.*
 
-*Vote.IDmsg reference Messages.IDmsg, not null.*
+Vote(<u>message_id,</u> <u>utilisateur_id</u>, up_vote).
 
-*Vote.IDuser reference Users.IDuser, not null.*
+*Vote.message_id reference Messages.message_id, not null.*
 
-Est_Lié(<u>discussionID</u>, valeur)
-*Est_Lié.discussionID reference Discussion.discussionID, NOT NULL*
-*Est_Lié.valeur reference Tag.valeur*
+*Vote.utilisateur_id reference Users.utilisateur_id, not null.*
 
-Tag(valeur, prioritaire, rang).
+Est_Lier(<u>discussion_id</u>, <u>tag_id</u>)
+
+*Est_Lier.discussion_id reference Discussion.discussion_id, NOT NULL*
+
+*Est_Lier.tag_id reference Tag.tag_id*
+
+Tag(tag_id, nom, prioritaire, rang).
 
 
+Message_Family(<u>message_parent</u>, <u>message_fils</u>).
+*Message_Family.message_id reference Messages.message_id, not null.*
+*Message_Family.message_id reference Messages.message_id, not null.*
