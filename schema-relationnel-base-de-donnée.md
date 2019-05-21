@@ -47,5 +47,7 @@ Tag(tag_id, nom, prioritaire, rang).
 
 
 Message_Family(<u>message_parent</u>, <u>message_fils</u>).
+
 *Message_Family.message_id reference Messages.message_id, not null.*
+
 *Message_Family.message_id reference Messages.message_id, not null.*
