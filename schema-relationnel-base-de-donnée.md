@@ -43,7 +43,7 @@ Est_Lier(<u>discussion_id</u>, <u>tag_id</u>)
 
 *Est_Lier.tag_id reference Tag.tag_id*
 
-Tag(tag_id, nom, prioritaire, rang).
+Tag(<u>tag_id</u>, nom, prioritaire, rang).
 
 
 Message_Family(<u>message_parent</u>, <u>message_fils</u>).
