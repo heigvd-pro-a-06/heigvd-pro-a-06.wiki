@@ -127,12 +127,20 @@ Pour plus d'information nous vous prions de vous référer au document UML.md
 Toutes nos tables ont été traduites en relation En respectant, les régles de passe d'entités aux relations.
 Pour plus de détails : [schema relationnel base de donnée](schema-relationnel-base-de-donnée)
 
+<<<<<<< HEAD
 Nous avons trois relation en plus, correspondant au passages des associations n à n en rélations. C'est notament le cas des associations est_lier, appartient et message_family
 
 ```
     Est_Lier(discussion_id, tag_id)
 
         Est_Lier.discussion_id reference Discussion.discussion_id, NOT NULL
+=======
+    ```
+
+
+​    
+    ```
+>>>>>>> cdc18798f6bebb3ebad35770306f0e852c762010
 
         Est_Lier.tag_id reference Tag.tag_id
         
@@ -168,7 +176,8 @@ to_complete
 
 ## Bilans personnels
 
-to_complete, un par personne?
+### Gabrielli Alexandre
+Durant ce projet j'ai particulièrement acquis de l'expérience dans le travail de groupe dans le domaine très particulier de l'informatique. En effet notre projet demandait une bonne synchronisation entre les différents membres car chacun dépendait du travail (et de la réussite) de l'autre. Bien que l'utilisation d'outils tels que git/gant/Kanban nous aide la communication reste un point essentiel.
 
 # Annexes
 
