@@ -12,6 +12,9 @@ Le client peut accéder à notre FrontEnd via une requête http sur le port 8080
 
 Afin de gérer les connexions et la mise à jour de notre base de donnée se fait via une API rest qui va servir de miroir de notre base de donnée (Postgress). 
 
+##commande d'installation des services sur docker 
+Schéma
+
 ## Guides de styles du projet
 
 ### SQL
