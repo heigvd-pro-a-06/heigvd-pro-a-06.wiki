@@ -47,10 +47,6 @@ Durant les laboratoires, les assistants/professeurs reçoivent souvent plusieurs
 
 Notre programme a pour but de proposer une application qui est un forum de discussions web, offrant un service, principalement à tous les étudiants de la HEIG-VD leur permettant de poser des questions en lien avec leurs cours ou avec l’école et répondre à d’autres étudiants posant des questions. l'application gère les fils de discussion et les réponses ainsi que le nombre de postings par page et un mécanisme de pagination pour se déplacer dans des sujets populaires. les étudiants pourront donc créer un compte, créer, modifier et supprimer des messages, répondre à des messages et faire des recherches. 
 
-## Besoins
-
-to_complete
-
 ## Déroulement du projet
 
 ### Planification
