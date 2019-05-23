@@ -127,7 +127,6 @@ Pour plus d'information nous vous prions de vous référer au document UML.md
 Toutes nos tables ont été traduites en relation En respectant, les régles de passe d'entités aux relations.
 Pour plus de détails : [schema relationnel base de donnée](schema-relationnel-base-de-donnée)
 
-<<<<<<< HEAD
 Nous avons trois relation en plus, correspondant au passages des associations n à n en rélations. C'est notament le cas des associations est_lier, appartient et message_family
 
 ```
