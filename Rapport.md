@@ -139,6 +139,14 @@ Durant ce projet j'ai particulièrement acquis de l'expérience dans le travail 
 ### Yimnaing Créscence
 La réalisation du projet de groupe a été bénéfique pour moi. Dans la mesure où j'ai approfondi mes connaissances dans la gestion des bases de données qui est un domaine qui me passionne. Également dans le développement d'applications web en passant par le déploiement d'une base de données sur docker. La cohésion du groupe, l'entraide et la disponibilité des membres ont été des facteurs importants dans l'accomplissement du projet. J’ai particulièrement apprécié l'organisation du travail en des taches collectives et individuelles, car chaque membre a pu soumettre ses propositions aux autres membres, et ainsi avoir leurs avis et inversement.
 
+### Youndzo Francine
+C'est la première fois que je travail sur un projet d'une telle envergure et avec autant de personnes impliquées dans le développement.Ce fut une experience très enrichissante sur plusieurs aspects à savoir: la redaction du cahier de charge d'une application, le développement de A à Z de ce dernier, la collaboration entre les membres de l'équipe, la gestion des tâches. Ce projet m'a permis de découvrir et de me familiariser avec plusieurs technologies tels que Spring boot, PostgreSQL et vueJs. Mon implication  dans la réalisation du backend m'a permis d'approfondir mes connaissances en programmation java avec Spring Boot qui m'aideront dans la réalisation d'autres projets. Etant étudiante de l'orientation TR j'ai beaucoup appris sur le déploiement des services d'une application sur Docker.
+j'aurai désiré m'impliquer autant dans le front-end comme je l'ai fait avec le back-end mais je n'ai malheureusement pas eu cette opportunité car ces technologies étaient toutes nouvelles pour moi, il fallait les apprendre avant de pouvoir les utiliser , le temps m'étais imparti.
+
+Pour ce qui concerne le management de l'équipe, Tiago a été un bon chef de projet qui a su donner des directives claires pour l'avancement du projet.Il a été toujours disponible lorsque nous avions des soucis quit à nous rencontrer individuellement et a su régler à son niveau les petits soucis internes à l'équipe.
+
+Globalement je pense que c'est une experience inoubliable qui m'aura permise de bâtir d'excellentes bases pour mes projets futurs.
+
 # Annexes
 
 ## Manuel d'installation
@@ -170,5 +178,4 @@ to_complete
 ## Manuel d'utilisation
 
 to_complete
-
 
