@@ -15,7 +15,7 @@ Afin de gérer les connexions et la mise à jour de notre base de donnée se fai
 ## Guides de styles du projet
 
 ### SQL
-voir l'annexte SQL guide style
+[Sql coding style guide](Sql-coding-style-guide)
 ### Java
 voir la page suivante:
 [Guide de Style Java](Guide-de-Style-Java)

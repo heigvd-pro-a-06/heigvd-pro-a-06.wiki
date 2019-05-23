@@ -22,7 +22,6 @@
 >   - Numéroter et donner une description des figures
 >   - Prendre position, justifier vos choix parmi les alternatives existantes
 > - Une fois vos rapports écrits, faites-les relire / corriger par vos camarades !
-
 ___
 
 *ici table des matières*
@@ -125,7 +124,16 @@ Pour plus d'information nous vous prions de vous référer au document UML.md
 
 ### Schéma relationnel
 
-to_complete
+Toutes nos tabbles ont été traduites en relation En respectant, les régles de passe d'entités aux relation.
+Pour plus d details sur ce schéma  
+
+    ```
+    
+    
+    ```
+
+Nous avons 3 relations en plus : 
+
 
 ## Application front end
 
