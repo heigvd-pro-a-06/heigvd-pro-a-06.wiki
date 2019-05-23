@@ -97,6 +97,11 @@ La forme générale est de définir une classe avec l'annotation RestController 
 
 Un mécanisme intéressant est l'annotation Autowired qui permet de définir un attribut repository directement lié dans le controller et qui sera garantit persistant (donc lié à la db).
 
+#### Authentification(JWT)
+
+JWT(Json Web Token) est un jeton permettant d’échanger des informations de manière sécurisée. Ce jeton est composé de trois parties, dont la dernière, la signature, permet d’en vérifier la légitimité. JWT est très souvent utilisé pour offrir une authentification sans état au sein d’applications. Plusieurs librairies permettent de manipuler ces tokens évitant ainsi l’écriture d’un code personnel pouvant donner lieu à des vulnérabilités.  
+
+
 #### Pour aller plus loin
 
 Actuellement, notre application utilise un système de token JWT. Une amélioration possible serait l'utilisation de SpringBoot Security.
