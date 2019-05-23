@@ -103,6 +103,26 @@ Actuellement, notre application utilise un système de token JWT. Une améliorat
 
 Dans un registre différent, un développeur qui souhaiterait modifier les paramètres généraux de l'application devrait le faire dans application.properties. (Connexion à la db, port utilisé, etc.)
 
+### Vue.js
+
+Pour la partie interface, nous avons choisis le célèbre framework javascript Vue.js. 
+
+Une application Vue est composée de "vues" et de "composants". À la manière d'un arbre, on part d'un composant racine dans lequel sont inclus tous les autres composants.
+
+Chaque fichier vue est découpé en trois sections:
+
+* la section **template** qui est du code HTML. Cette section peut contenir des interpolations avec des "moustaches" `{{some property}}` ou des directives v-if, v-for, etc. Celles-ci seront alors converties par Vue en HTML valide et réactif.
+* La section **style** qui correspond au CSS du composant. On pourrait également utiliser un style préprocesseur tel que sass, scss, etc.
+* **Script** permet de définir les propriétés en tant qu'objet logique de notre composant. On pourra y mettre des attributs, des méthodes, etc. Pour plus de détails sur le fonctionnement d'un composant, il est bien d'avoir en tête le cycle de vie d'un composant Vue. 
+
+#### Modules supplémentaires
+
+Afin de permettre de passer d'une page à l'autre sans rechargement, nous avons utiliser le module vue-router. À cet effet, le fichier router.js permet de déclarer de nouvelles routes.
+
+Autre aspect important: **Vuex**. Lorsque l'on a beaucoup de données et d'états qui doivent rester cohérents entre plusieurs composants d'une application, nous avons besoin d'une seule source de vérité. C'est ce rôle que joue Vuex. Il nous permet de mettre en place un design pattern courant pour gérer les états à travers des getter, mutations et setter. Le tout facilite grandement l'aspect réactif de l'applicaiton.
+
+
+
 ## Guides de styles du projet
 
 ### SQL
