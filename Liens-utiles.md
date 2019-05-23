@@ -23,6 +23,8 @@ todo, rapatrier ici
 
 [SpringBoot Security](https://youtu.be/EPd-u8ibXBY)
 
+[SpringBoot Security with jwt](https://blog.ippon.fr/2017/10/12/preuve-dauthentification-avec-jwt/)
+
 # DB
 ## Postgresql
 [postgresql commandes](https://www.postgresql.org/docs/9/app-psql.html)
