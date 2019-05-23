@@ -18,7 +18,7 @@ Schéma
 ## Guides de styles du projet
 
 ### SQL
-voir l'annexte SQL guide style
+[Sql coding style guide](Sql-coding-style-guide)
 ### Java
 voir la page suivante:
 [Guide de Style Java](Guide-de-Style-Java)

@@ -1,5 +1,7 @@
 # Rapport
 
+################# TO DO : structurer le rapport(Qu'est ce qui va dans le rapport_dev ?)
+
 *Format temporaire pour la rédaction, après on passera sur quelque chose de plus propre*
 
 *todos: cette section est à retirer à la fin*
@@ -22,7 +24,6 @@
 >   - Numéroter et donner une description des figures
 >   - Prendre position, justifier vos choix parmi les alternatives existantes
 > - Une fois vos rapports écrits, faites-les relire / corriger par vos camarades !
-
 ___
 
 *ici table des matières*
@@ -52,6 +53,8 @@ to_complete
 
 ## Déroulement du projet
 
+### Planification
+
 Voici notre diagramme de Gannt pour la planification initiale du projet
 
 ![planif1](fichier%20source/planif1.PNG)
@@ -60,17 +63,25 @@ Voici notre diagramme de Gannt pour la planification initiale du projet
 
 Nous avons relativement bien réussi à nous y tenir. Heureusement, les différentes tâches comportaient des marges dont nous avons eu besoin pour corriger certaines erreurs.
 
+### Organisation
+
 Pour la gestion de l'avancement du projet, nous avons utilisé l'outil en ligne Trello qui permet de faire du "Kanban". 
 
 ![trello](fichier%20source/trello.PNG)
 
 Nous avons ainsi pu réduire les tâches à réaliser à une petite granularité pour avancer de manière incrémentale. Aussi, nous avons utilisé le système de issues de Github en complètement. Entre ces deux outils complémentaires, plus d'une centaines de tâches ont été réalisés.  
 
+### En bref
+
 to_complete
 
-statistiques diverses, screenshots, etc.
+Durant notre projet, nous avons effectué plus de 320 commits sur un repository de groupes. Afin de faciliter le workflow, chacun avait son fork.
 
-À placer dans une partie bilan / conclusion?
+![Git](fichier%20source/Git.png)
+
+À la fin de notre projet, nous pouvons voir que nous avons majoritairement travaillé sur la partie Spring en Java. Le frontend Vuejs quant à lui occupe la seconde place suivi de Sql.
+
+![Git](fichier%20source/Git2.png)
 
 # Conception
 
@@ -103,7 +114,7 @@ Notre projet se découpe en trois partie majeures:
    Un framework écrit en javascript qui utilise une logique de composants pour fournir une interface réactive et dynamique.
 
 ## Base de données
-## Base de données
+
 
 ### choix implémentions
 
@@ -125,7 +136,30 @@ Pour plus d'information nous vous prions de vous référer au document UML.md
 
 ### Schéma relationnel
 
-to_complete
+Toutes nos tables ont été traduites en relation En respectant, les régles de passe d'entités aux relations.
+Pour plus de détails : [schema relationnel base de donnée](schema-relationnel-base-de-donnée)
+
+Nous avons trois relation en plus, correspondant au passages des associations n à n en rélations. C'est notament le cas des associations est_lier, appartient et message_family
+
+```
+    Est_Lier(discussion_id, tag_id)
+
+        Est_Lier.discussion_id reference Discussion.discussion_id, NOT NUL
+       Est_Lier.tag_id reference Tag.tag_id
+        
+    Appartient(departement_id, utilisateur_id)
+
+        Appartient.departement_id reference Departement.departement_id, not null.
+
+        Appartient.utilisateur_id reference Utilisateur.utilisateur_id, not null.
+
+    Message_Family(message_parent, message_fils).
+
+        Message_Family.message_id reference Messages.message_id, not null.
+
+        Message_Family.message_id reference Messages.message_id, not null.
+    
+```
 
 ## Application front end
 
@@ -145,7 +179,8 @@ to_complete
 
 ## Bilans personnels
 
-to_complete, un par personne?
+### Gabrielli Alexandre
+Durant ce projet j'ai particulièrement acquis de l'expérience dans le travail de groupe dans le domaine très particulier de l'informatique. En effet notre projet demandait une bonne synchronisation entre les différents membres car chacun dépendait du travail (et de la réussite) de l'autre. Bien que l'utilisation d'outils tels que git/gant/Kanban nous aide la communication reste un point essentiel.
 
 # Annexes
 
