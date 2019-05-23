@@ -53,6 +53,8 @@ to_complete
 
 ## Déroulement du projet
 
+### Planification
+
 Voici notre diagramme de Gannt pour la planification initiale du projet
 
 ![planif1](fichier%20source/planif1.PNG)
@@ -61,17 +63,25 @@ Voici notre diagramme de Gannt pour la planification initiale du projet
 
 Nous avons relativement bien réussi à nous y tenir. Heureusement, les différentes tâches comportaient des marges dont nous avons eu besoin pour corriger certaines erreurs.
 
+### Organisation
+
 Pour la gestion de l'avancement du projet, nous avons utilisé l'outil en ligne Trello qui permet de faire du "Kanban". 
 
 ![trello](fichier%20source/trello.PNG)
 
 Nous avons ainsi pu réduire les tâches à réaliser à une petite granularité pour avancer de manière incrémentale. Aussi, nous avons utilisé le système de issues de Github en complètement. Entre ces deux outils complémentaires, plus d'une centaines de tâches ont été réalisés.  
 
+### En bref
+
 to_complete
 
-statistiques diverses, screenshots, etc.
+Durant notre projet, nous avons effectué plus de 320 commits sur un repository de groupes. Afin de faciliter le workflow, chacun avait son fork.
 
-À placer dans une partie bilan / conclusion?
+![Git](fichier%20source/Git.png)
+
+À la fin de notre projet, nous pouvons voir que nous avons majoritairement travaillé sur la partie Spring en Java. Le frontend Vuejs quant à lui occupe la seconde place suivi de Sql.
+
+![Git](fichier%20source/Git2.png)
 
 # Conception
 
