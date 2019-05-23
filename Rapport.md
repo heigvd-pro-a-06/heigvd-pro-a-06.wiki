@@ -147,6 +147,11 @@ Pour ce qui concerne le management de l'équipe, Tiago a été un bon chef de pr
 
 Globalement je pense que c'est une experience inoubliable qui m'aura permise de bâtir d'excellentes bases pour mes projets futurs.
 
+
+### Lankeu Cedric
+Ce projet a été pour moi une grande expérience. J'ai appris de nouveaux outils(Trello, Git, PostMan, Swagger et bien d'autres...) et de nouvelles technologies utile pour le développement d'applications web. ça a aussi été une bonne expérience de travailler en groupe, car j'ai apprecié l'entraide entre les membre et la strategie utilisé par le chef de groupe pour l'organisation des taches. 
+
+
 # Annexes
 
 ## Manuel d'installation
