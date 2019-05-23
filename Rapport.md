@@ -133,16 +133,8 @@ Nous avons trois relation en plus, correspondant au passages des associations n 
 ```
     Est_Lier(discussion_id, tag_id)
 
-        Est_Lier.discussion_id reference Discussion.discussion_id, NOT NULL
-=======
-    ```
-
-
-​    
-    ```
->>>>>>> cdc18798f6bebb3ebad35770306f0e852c762010
-
-        Est_Lier.tag_id reference Tag.tag_id
+        Est_Lier.discussion_id reference Discussion.discussion_id, NOT NUL
+       Est_Lier.tag_id reference Tag.tag_id
         
     Appartient(departement_id, utilisateur_id)
 
