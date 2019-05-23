@@ -22,6 +22,7 @@ todo, rapatrier ici
 [documentation officielle 2.1.3](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/html/)
 
 [SpringBoot Security](https://youtu.be/EPd-u8ibXBY)
+[SpringBoot Security with jwt](https://blog.ippon.fr/2017/10/12/preuve-dauthentification-avec-jwt/)
 
 # DB
 ## Postgresql
