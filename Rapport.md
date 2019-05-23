@@ -69,9 +69,11 @@ Nous avons ainsi pu réduire les tâches à réaliser à une petite granularité
 
 ### En bref
 
-to_complete
+Durant ce projet nous avons travaillé en moyenne plus de 80 heures. Nous déplorons que deux de nos camarades aie eu des difficultés à garder leur journal de travail à jour, bien qu'il aie fournit un effort appréciable à l'aventure.
 
-Durant notre projet, nous avons effectué plus de 320 commits sur un repository de groupes. Afin de faciliter le workflow, chacun avait son fork.
+![Heures](fichier%20source/heure.png)
+
+Durant notre projet, nous avons effectué plus de 320 commits sur un repository de groupes. Afin de faciliter le workflow, chacun avait son fork. Plus de 100 pull requests ont été fermés. 
 
 ![Git](fichier%20source/Git.png)
 
@@ -117,19 +119,27 @@ Afin de se faire une idée du produit que nous allions réaliser, nous avons ré
 
 ## Application front end
 
-### Maquette
 
-to_complete
 
 # Réalisation
 
 to_complete
 
-# Bilan
+# Conclusion
 
 ## Connaissances acquises
 
-to_complete
+Durant ce projet, nous avons appris les connaissances suivantes:
+
+Gestion de projet Kanban, travail collaboratif avec Github, outils de collaborations Google Drive.
+
+PostgreSQL: Écriture de scripts sql conséquents, création de triggers et de fonctions. Utilisation d'une base de données avec une interface en lignes de commandes. 
+
+Springboot: Approche MVC, Utilisation de Lombok, annotations Java avancées, requêtes http, sérialisation Json, concepts des API Rest, tokens JWT.
+
+Vue.js: fondamentaux du web, javascript, design pattern store et interfaces en composants. Création de composants réactifs. Utilisation de données fetch dans une API.
+
+Déploiement Docker complet avec Dockerfile, volumes, docker-compose, créations de scripts, déploiement sur serveur Linux. 
 
 ## Bilans personnels
 
@@ -137,38 +147,10 @@ to_complete
 Durant ce projet j'ai particulièrement acquis de l'expérience dans le travail de groupe dans le domaine très particulier de l'informatique. En effet notre projet demandait une bonne synchronisation entre les différents membres car chacun dépendait du travail (et de la réussite) de l'autre. Bien que l'utilisation d'outils tels que git/gant/Kanban nous aide la communication reste un point essentiel.
 
 ### Yimnaing Créscence
-La réalisation du projet de groupe a été bénéfique pour moi. Dans la mesure où j'ai approfondi mes connaissances dans la gestion des bases de données qui est un domaine qui me passionne. Également dans le développement d'applications web en passant par le déploiement d'une base de données sur docker. La cohésion du groupe, l'entraide et la disponibilité des membres ont été des facteurs importants dans l'accomplissement du projet. J’ai particulièrement apprécié l'organisation du travail en des taches collectives et individuelles, car chaque membre a pu soumettre ses propositions aux autres membres, et ainsi avoir leurs avis et inversement.
+La réalisation du projet de groupe a été bénéfique pour moi. Dans la mesure où j'ai approfondi mes connaissances dans la gestion des bases de données qui est un domaine qui me passionne. Également dans le développement d'applications web en passant par le déploiement d'une base de données sur docker. La cohésion du groupe, l'entraide et la disponibilité des membres ont été des facteurs importants dans l'accomplissement du projet. J’ai particulièrement apprécié l'organisation du travail en des tâches collectives et individuelles, car chaque membre a pu soumettre ses propositions aux autres membres, et ainsi avoir leurs avis et inversement.
 
-# Annexes
+### Tiago Póvoa
 
-## Manuel d'installation
+Ce projet a été avant tout une expérience humaine. Avoir été chef de projet et gérer de bout en bout de la planification à l'organisation quotidienne était très enrichissant. 
 
-### Dépendances / Prérequis
-
-PostgreSQL 9.6.12
-
-Java JDK 11 
-
-Springboot 2.1.3 
-
-Voir pom.xml pour les dépendances supplémentaires du backend.
-
-
-
-Node.js 11.11.0 
-
-npm 6.9.0 
-
-Vue.js 3.5.1 
-
-Voir package.json pour les dépendances supplémentaires du frontend.
-
-### Build et installation
-
-to_complete
-
-## Manuel d'utilisation
-
-to_complete
-
-
+Aussi, j'ai beaucoup apprécié développer des compétences dans le web, étant de cette profession initialement. Je pense, à titre personnel, qu'un projet web de ce type là, avant d'avoir eu les cours associés de troisième année, aura été un challenge et nous aura permis de bien nous préparer pour la dernière étape de nos études.

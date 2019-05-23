@@ -121,7 +121,7 @@ Afin de permettre de passer d'une page à l'autre sans rechargement, nous avons 
 
 Autre aspect important: **Vuex**. Lorsque l'on a beaucoup de données et d'états qui doivent rester cohérents entre plusieurs composants d'une application, nous avons besoin d'une seule source de vérité. C'est ce rôle que joue Vuex. Il nous permet de mettre en place un design pattern courant pour gérer les états à travers des getter, mutations et setter. Le tout facilite grandement l'aspect réactif de l'applicaiton.
 
-
+Finalement, pour faire des requêtes à l'api, nous utilisons Axios.
 
 ## Guides de styles du projet
 
