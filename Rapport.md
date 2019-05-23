@@ -36,7 +36,7 @@ to_complete
 
 Le département TIC de la HEIG-VD prévoit durant le quatrième semestre de formation, un projet de semestre à effectuer en groupe (six étudiants dans notre cas). Le dessein était d'abord de mettre en œuvre les connaissances acquises tout au long des semestres précédents. Ensuite de prendre conscience des impératifs d'organisation, de communication et de planification inhérent au travail de groupe. Enfin de réaliser un projet d'une certaine ampleur. Nous disposons de seize semaines, au terme desquelles, nous devons rendre un projet complet et fonctionnel, ainsi que des documentations adéquates. Entre autres manuel d'utilisation, guide d'installation, un rapport. Nous devons également être capable de présenter et défendre le travail effectué durant le temps imparti. Un crédit valant trente heures de travail, le temps de travail est de cinq cent quarante heures pour toute l’équipe, soit en moyenne cinq heures et demie par membres du projet, par semaine. 
 
-L'équipe de projet est formé d'Alexandre Gabrieli (Intégration Manager/secrétaire/responsable guide de style), Tiago Póvoa Quinteiro(chef du projet), Créscence Yimnaing(remplaçante chef de projet), Francine Youndzo(git mistress), Cédric Lankeu et Max Caduff. Dans ce rapport, nous allons d'abord expliquer le déroulement du projet et sa conception. Ensuite nous aborderons nos choix d'implémentation et la réalisation du projet. Enfin nous ferons un bilan, et proposerons des manuels d'installation et d'utilisation.
+L'équipe de projet est formé d'Alexandre Gabrieli (Intégration Manager/secrétaire/responsable guide de style), Tiago Póvoa Quinteiro (chef du projet), Créscence Yimnaing (remplaçante chef de projet), Francine Youndzo (git mistress), Cédric Lankeu et Max Caduff. Dans ce rapport, nous allons d'abord expliquer le déroulement du projet et sa conception. Ensuite nous aborderons nos choix d'implémentation et la réalisation du projet. Enfin nous ferons un bilan, et proposerons des manuels d'installation et d'utilisation.
 
 
 ## Contexte
@@ -81,7 +81,7 @@ Durant notre projet, nous avons effectué plus de 320 commits sur un repository 
 
 # Conception
 
-## Choix des technologies utilisées
+Choix des technologies utilisées
 
 Pour notre application de forum, nous avions besoin de gérer la persistance des données, de gérer la logique métier et de mettre en avant une interface accessible. 
 
@@ -108,6 +108,12 @@ Notre projet se découpe en trois partie majeures:
 3. Une application web Vue.js
 
    Un framework écrit en javascript qui utilise une logique de composants pour fournir une interface réactive et dynamique.
+
+## Maquette
+
+Afin de se faire une idée du produit que nous allions réaliser, nous avons réalisé une charte graphique puis des maquettes de l'application. Celles-ci ont été effectuées à l'aide de l'outil Adobe XD spécialement conçu pour la création de sites web et d'interfaces d'applications. 
+
+![Maquette_A](fichier%20source/MaquetteHome.png)
 
 ## Base de données
 
