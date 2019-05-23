@@ -102,7 +102,7 @@ Notre projet se découpe en trois partie majeures:
    Un framework écrit en javascript qui utilise une logique de composants pour fournir une interface réactive et dynamique.
 
 ## Base de données
-## Base de données
+
 
 ### choix implémentions
 
@@ -124,16 +124,31 @@ Pour plus d'information nous vous prions de vous référer au document UML.md
 
 ### Schéma relationnel
 
-Toutes nos tabbles ont été traduites en relation En respectant, les régles de passe d'entités aux relation.
-Pour plus d details sur ce schéma  
+Toutes nos tables ont été traduites en relation En respectant, les régles de passe d'entités aux relations.
+Pour plus de détails : [schema relationnel base de donnée](schema-relationnel-base-de-donnée)
 
-    ```
+Nous avons trois relation en plus, correspondant au passages des associations n à n en rélations. C'est notament le cas des associations est_lier, appartient et message_family
+
+```
+    Est_Lier(discussion_id, tag_id)
+
+        Est_Lier.discussion_id reference Discussion.discussion_id, NOT NULL
+
+        Est_Lier.tag_id reference Tag.tag_id
+        
+    Appartient(departement_id, utilisateur_id)
+
+        Appartient.departement_id reference Departement.departement_id, not null.
+
+        Appartient.utilisateur_id reference Utilisateur.utilisateur_id, not null.
+
+    Message_Family(message_parent, message_fils).
+
+        Message_Family.message_id reference Messages.message_id, not null.
+
+        Message_Family.message_id reference Messages.message_id, not null.
     
-    
-    ```
-
-Nous avons 3 relations en plus : 
-
+```
 
 ## Application front end
 
