@@ -128,8 +128,9 @@ Toutes nos tabbles ont été traduites en relation En respectant, les régles de
 Pour plus d details sur ce schéma  
 
     ```
-    
-    
+
+
+​    
     ```
 
 Nous avons 3 relations en plus : 
@@ -153,7 +154,8 @@ to_complete
 
 ## Bilans personnels
 
-to_complete, un par personne?
+### Gabrielli Alexandre
+Durant ce projet j'ai particulièrement acquis de l'expérience dans le travail de groupe dans le domaine très particulier de l'informatique. En effet notre projet demandait une bonne synchronisation entre les différents membres car chacun dépendait du travail (et de la réussite) de l'autre. Bien que l'utilisation d'outils tels que git/gant/Kanban nous aide la communication reste un point essentiel.
 
 # Annexes
 
