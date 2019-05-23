@@ -1,5 +1,7 @@
 # Rapport
 
+################# TO DO : structurer le rapport(Qu'est ce qui va dans le rapport_dev ?)
+
 *Format temporaire pour la rédaction, après on passera sur quelque chose de plus propre*
 
 *todos: cette section est à retirer à la fin*
