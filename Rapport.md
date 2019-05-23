@@ -137,7 +137,7 @@ to_complete
 Durant ce projet j'ai particulièrement acquis de l'expérience dans le travail de groupe dans le domaine très particulier de l'informatique. En effet notre projet demandait une bonne synchronisation entre les différents membres car chacun dépendait du travail (et de la réussite) de l'autre. Bien que l'utilisation d'outils tels que git/gant/Kanban nous aide la communication reste un point essentiel.
 
 ### Yimnaing Créscence
-La réalisation du projet du groupe a été bénéfique pour moi. Dans la mesure où j'ai approfondi mes connaissances dans la gestion des bases de données qui est un domaine qui me passionne. Également dans le développement d'applications web en passant par le déploiement d'une base de données sur docker. La cohésion du groupe, l'entraide et la disponibilité des membres ont été des facteurs importants dans l'accomplissement du projet. J’ai particulièrement apprécié l'organisation du travail en des taches collectives et individuelles, car chaque membre a pu soumettre ses propositions aux autres membres, et ainsi avoir leurs avis et inversement.
+La réalisation du projet de groupe a été bénéfique pour moi. Dans la mesure où j'ai approfondi mes connaissances dans la gestion des bases de données qui est un domaine qui me passionne. Également dans le développement d'applications web en passant par le déploiement d'une base de données sur docker. La cohésion du groupe, l'entraide et la disponibilité des membres ont été des facteurs importants dans l'accomplissement du projet. J’ai particulièrement apprécié l'organisation du travail en des taches collectives et individuelles, car chaque membre a pu soumettre ses propositions aux autres membres, et ainsi avoir leurs avis et inversement.
 
 # Annexes
 
